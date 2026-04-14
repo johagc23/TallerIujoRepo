@@ -1,0 +1,5 @@
+C:\Users\Usuario\Documents\TALLER\TallerIUJO\TallerIUJO\bin\Debug\TallerIUJO.exe
+C:\Users\Usuario\Documents\TALLER\TallerIUJO\TallerIUJO\bin\Debug\TallerIUJO.pdb
+C:\Users\Usuario\Documents\TALLER\TallerIUJO\TallerIUJO\obj\Debug\TallerIUJO.csprojResolveAssemblyReference.cache
+C:\Users\Usuario\Documents\TALLER\TallerIUJO\TallerIUJO\obj\Debug\TallerIUJO.exe
+C:\Users\Usuario\Documents\TALLER\TallerIUJO\TallerIUJO\obj\Debug\TallerIUJO.pdb
